@@ -1,0 +1,992 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Al Makkah Hair Oil — 100% Natural Hair Fall Control & Fast Growth</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary: #123f2d;
+            --primary-dark: #0a261a;
+            --primary-light: #1b5e43;
+            --accent: #d4af37;
+            --accent-hover: #b5952d;
+            --bg-light: #fafaf8;
+            --white: #ffffff;
+            --text-main: #2b3a32;
+            --text-muted: #5e6b63;
+            --border-color: #e6e9e6;
+            --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.04);
+            --shadow-md: 0 12px 30px rgba(0, 0, 0, 0.06);
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--bg-light);
+            color: var(--text-main);
+            line-height: 1.6;
+            font-size: 16px;
+            overflow-x: hidden;
+            letter-spacing: 0.2px;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            color: var(--primary-dark);
+            line-height: 1.25;
+        }
+
+        a { text-decoration: none; color: inherit; }
+        ul { list-style: none; }
+
+        /* Smooth Top Marquee / Ticker Animation Bar */
+        .marquee-bar {
+            background-color: var(--accent);
+            color: var(--primary-dark);
+            font-weight: 700;
+            font-size: 0.85rem;
+            padding: 8px 0;
+            overflow: hidden;
+            white-space: nowrap;
+            position: relative;
+        }
+        .marquee-content {
+            display: inline-block;
+            animation: marquee 22s linear infinite;
+        }
+        .marquee-content span {
+            margin: 0 35px;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        @keyframes marquee {
+            0% { transform: translateX(0%); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* Announcement Bar */
+        .top-announcement {
+            background-color: var(--primary-dark);
+            color: var(--white);
+            text-align: center;
+            font-size: 0.85rem;
+            padding: 8px 15px;
+            font-weight: 500;
+        }
+        .top-announcement span { color: var(--accent); }
+
+        /* Header */
+        header {
+            background: var(--white);
+            box-shadow: var(--shadow-sm);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .nav-container {
+            max-width: 1350px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+        }
+
+        .brand-logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-family: 'Playfair Display', serif;
+        }
+        .brand-logo i { color: var(--accent); font-size: 1.3rem; }
+
+        .nav-links {
+            display: flex;
+            gap: 25px;
+            align-items: center;
+        }
+        .nav-links a {
+            font-weight: 500;
+            font-size: 0.95rem;
+            color: var(--text-main);
+            transition: var(--transition);
+        }
+        .nav-links a:hover { color: var(--accent); }
+
+        .nav-cta {
+            background-color: var(--primary);
+            color: var(--white)!important;
+            padding: 8px 20px;
+            border-radius: 30px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            box-shadow: 0 4px 10px rgba(18, 63, 45, 0.2);
+            transition: var(--transition);
+        }
+        .nav-cta:hover { background-color: var(--primary-dark); transform: translateY(-2px); }
+
+        .mobile-menu-btn { display: none; font-size: 1.4rem; color: var(--primary); cursor: pointer; }
+
+        /* Hero Section */
+        .hero {
+            padding: 40px 20px 50px 20px;
+            background: linear-gradient(135deg, #f2f6f3 0%, #e8f0ec 100%);
+            display: flex;
+            align-items: center;
+        }
+
+        .hero-grid {
+            max-width: 1350px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .hero-badge {
+            background: rgba(212, 175, 55, 0.15);
+            color: #997a15;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            margin-bottom: 12px;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            line-height: 1.15;
+            margin-bottom: 15px;
+        }
+        .hero h1 span { color: var(--accent); font-style: italic; }
+
+        .hero p {
+            font-size: 1.05rem;
+            color: var(--text-muted);
+            margin-bottom: 25px;
+            max-width: 600px;
+        }
+
+        .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+
+        .btn-primary {
+            background-color: var(--primary);
+            color: var(--white);
+            padding: 14px 28px;
+            border-radius: 30px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 6px 15px rgba(18, 63, 45, 0.2);
+            transition: var(--transition);
+        }
+        .btn-primary:hover { background-color: var(--primary-dark); transform: translateY(-2px); }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--primary);
+            border: 2px solid var(--primary);
+            padding: 12px 24px;
+            border-radius: 30px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: var(--transition);
+        }
+        .btn-secondary:hover { background-color: var(--primary); color: var(--white); }
+
+        .hero-card {
+            background: var(--white);
+            padding: 25px;
+            border-radius: 20px;
+            box-shadow: var(--shadow-md);
+            border: 1px solid var(--border-color);
+            text-align: center;
+            animation: floatCard 4s ease-in-out infinite;
+        }
+        @keyframes floatCard {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-8px); }
+        }
+
+        .hero-card img {
+            width: 100%;
+            height: 320px;
+            object-fit: cover;
+            border-radius: 14px;
+            margin-bottom: 15px;
+        }
+        .hero-card .product-title { font-size: 1.6rem; color: var(--primary); margin-bottom: 6px; }
+        .hero-card .price-tag { font-size: 1.4rem; font-weight: 700; color: var(--accent); margin-bottom: 12px; }
+        .hero-card .price-tag span { font-size: 1rem; text-decoration: line-through; color: #999; margin-left: 6px; }
+
+        /* Stats Section */
+        .stats-section {
+            background-color: var(--primary);
+            color: var(--white);
+            padding: 30px 20px;
+        }
+        .stats-grid {
+            max-width: 1350px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            text-align: center;
+        }
+        .stat-item h3 { font-size: 2.2rem; color: var(--accent); margin-bottom: 5px; font-weight: 700; }
+        .stat-item p { font-size: 0.9rem; color: #E2E8E0; }
+
+        /* General Section Layout */
+        section { padding: 70px 20px; }
+        
+        .section-header { text-align: center; max-width: 750px; margin: 0 auto 40px auto; }
+        .section-header span {
+            color: var(--accent);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 0.8rem;
+            display: block;
+            margin-bottom: 8px;
+        }
+        .section-header h2 { font-size: 2.4rem; margin-bottom: 12px; }
+        .section-header p { color: var(--text-muted); font-size: 1rem; }
+
+        /* Grids */
+        .features-grid {
+            max-width: 1350px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .products-grid {
+            max-width: 1350px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        /* About Section */
+        .about-section { background: var(--white); }
+        .about-grid {
+            max-width: 1350px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+        .about-image-wrapper img {
+            width: 100%;
+            height: 420px;
+            object-fit: cover;
+            border-radius: 20px;
+            box-shadow: var(--shadow-md);
+        }
+        .about-content h2 { font-size: 2.3rem; margin-bottom: 15px; }
+        .about-content p { color: var(--text-muted); margin-bottom: 15px; font-size: 1rem; }
+        .about-features {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            margin-top: 25px;
+        }
+        .about-feature-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            color: var(--primary);
+        }
+        .about-feature-item i {
+            background-color: rgba(18, 63, 45, 0.1);
+            color: var(--primary);
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.8rem;
+        }
+
+        /* Feature Cards */
+        .feature-card {
+            background: var(--white);
+            padding: 30px 25px;
+            border-radius: 18px;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--border-color);
+            transition: var(--transition);
+        }
+        .feature-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-md); }
+        .feature-icon-box {
+            width: 60px;
+            height: 60px;
+            background: rgba(18, 63, 45, 0.08);
+            color: var(--primary);
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+        }
+        .feature-card h3 { font-size: 1.3rem; margin-bottom: 10px; }
+        .feature-card p { font-size: 0.9rem; color: var(--text-muted); }
+
+        /* Product Cards */
+        .product-card {
+            background: var(--bg-light);
+            border-radius: 18px;
+            overflow: hidden;
+            border: 1px solid var(--border-color);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: var(--transition);
+        }
+        .product-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-md); }
+        .product-img-box {
+            height: 190px;
+            background: #fff;
+            position: relative;
+            border-bottom: 1px solid var(--border-color);
+        }
+        .product-img-box img { width: 100%; height: 100%; object-fit: cover; }
+        .badge-tag {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            background-color: var(--accent);
+            color: var(--primary-dark);
+            font-size: 0.7rem;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 15px;
+            text-transform: uppercase;
+        }
+        .product-details { padding: 18px; }
+        .product-details h3 { font-size: 1.15rem; margin-bottom: 6px; }
+        .product-details p { font-size: 0.85rem; color: var(--text-muted); margin-bottom: 12px; }
+        .product-footer { display: flex; justify-content: space-between; align-items: center; }
+        .product-price { font-size: 1.1rem; font-weight: 700; color: var(--primary); }
+        .product-price span { font-size: 0.75rem; text-decoration: line-through; color: #999; margin-left: 5px; }
+        .btn-buy { background-color: var(--primary); color: var(--white); padding: 7px 15px; border-radius: 18px; font-weight: 600; font-size: 0.8rem; transition: var(--transition); border: none; cursor: pointer; }
+        .btn-buy:hover { background-color: var(--accent); color: var(--primary-dark); }
+
+        /* Ingredients */
+        .ingredients-section { background: linear-gradient(135deg, #123f2d 0%, #0a261a 100%); color: var(--white); }
+        .ingredients-section .section-header h2 { color: var(--white); }
+        .ingredients-section .section-header p { color: #d0ded7; }
+        .ingredients-grid {
+            max-width: 1350px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+        .ingredient-item {
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 30px 20px;
+            border-radius: 18px;
+            text-align: center;
+            transition: var(--transition);
+        }
+        .ingredient-item:hover { transform: translateY(-5px); background: rgba(255, 255, 255, 0.1); }
+        .ingredient-item i { font-size: 2rem; color: var(--accent); margin-bottom: 15px; }
+        .ingredient-item h4 { font-size: 1.15rem; margin-bottom: 8px; color: var(--white); }
+        .ingredient-item p { font-size: 0.9rem; color: #c0d1c8; }
+
+        /* Testimonials Slider Container */
+        .testimonials-container {
+            max-width: 1350px;
+            margin: 0 auto;
+            overflow: hidden;
+            position: relative;
+        }
+        .testimonials-track {
+            display: flex;
+            gap: 25px;
+            transition: transform 0.5s ease;
+        }
+        .testimonial-card {
+            min-width: calc(33.333% - 17px);
+            background: var(--white);
+            padding: 35px 25px;
+            border-radius: 18px;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--border-color);
+            flex-shrink: 0;
+            height: auto;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .testimonial-stars { color: var(--accent); margin-bottom: 12px; font-size: 0.9rem; }
+        .testimonial-card p { font-size: 1rem; font-style: italic; margin-bottom: 20px; color: var(--text-main); }
+        .client-meta h4 { font-size: 1rem; }
+        .client-meta span { font-size: 0.85rem; color: var(--text-muted); }
+
+        /* Order Section */
+        .order-section { background: linear-gradient(135deg, #f2f6f3 0%, #e8f0ec 100%); }
+        .order-wrapper {
+            max-width: 750px;
+            margin: 0 auto;
+            background: var(--white);
+            padding: 40px 30px;
+            border-radius: 22px;
+            box-shadow: var(--shadow-md);
+        }
+        /* FIXED: Single column layout for mobile so fields never get cut off */
+        .order-form { display: grid; grid-template-columns: 1fr; gap: 15px; margin-top: 25px; }
+        .form-group { display: flex; flex-direction: column; gap: 6px; }
+        .form-group label { font-weight: 600; font-size: 0.85rem; color: var(--primary-dark); }
+        .form-group input, .form-group select, .form-group textarea {
+            padding: 12px 15px;
+            border-radius: 10px;
+            border: 1px solid var(--border-color);
+            background: var(--bg-light);
+            font-size: 0.95rem;
+            color: var(--text-main);
+            outline: none;
+            width: 100%;
+            transition: border 0.3s;
+        }
+        .form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color: var(--primary); }
+        .btn-submit-order {
+            background-color: var(--accent);
+            color: var(--primary-dark);
+            padding: 16px;
+            border-radius: 10px;
+            font-weight: 700;
+            font-size: 1.05rem;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+            transition: var(--transition);
+            width: 100%;
+        }
+        .btn-submit-order:hover { background-color: var(--accent-hover); transform: translateY(-2px); }
+
+        /* Footer */
+        footer { background-color: var(--primary-dark); color: #b3c7bc; padding: 50px 20px 20px 20px; }
+        .footer-grid {
+            max-width: 1350px;
+            margin: 0 auto 35px auto;
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1.5fr;
+            gap: 30px;
+        }
+        .footer-col h3 { color: var(--white); font-size: 1.1rem; margin-bottom: 15px; }
+        .footer-links-list li { margin-bottom: 10px; }
+        .social-icons { display: flex; gap: 12px; margin-top: 15px; }
+        .social-icons a {
+            width: 36px; height: 36px; background: rgba(255, 255, 255, 0.08); color: var(--white);
+            border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1rem;
+            transition: var(--transition);
+        }
+        .social-icons a:hover { background-color: var(--accent); color: var(--primary-dark); }
+        .footer-bottom { border-top: 1px solid rgba(255, 255, 255, 0.1); padding-top: 18px; text-align: center; font-size: 0.8rem; }
+
+        /* --- MOBILE LAYOUT OPTIMIZATION --- */
+        @media (max-width: 1024px) {
+            .hero-grid, .about-grid { grid-template-columns: 1fr; gap: 25px; text-align: center; }
+            .hero-content { display: flex; flex-direction: column; align-items: center; }
+            .hero-actions { justify-content: center; }
+            .footer-grid { grid-template-columns: repeat(2, 1fr); }
+            .about-features { grid-template-columns: repeat(2, 1fr); text-align: left; max-width: 450px; margin: 15px auto; }
+            .testimonial-card { min-width: calc(50% - 12px); }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none; flex-direction: column; position: absolute; top: 65px; left: 0;
+                width: 100%; background: var(--white); padding: 20px; box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            }
+            .nav-links.mobile-active { display: flex; }
+            .mobile-menu-btn { display: block; }
+            
+            section { padding: 40px 15px; }
+            .hero h1 { font-size: 2rem; }
+            .section-header h2 { font-size: 1.6rem; }
+            
+            .products-grid {
+                display: flex;
+                overflow-x: auto;
+                scroll-snap-type: x mandatory;
+                gap: 15px;
+                padding-bottom: 15px;
+                scrollbar-width: none;
+            }
+            .products-grid::-webkit-scrollbar { display: none; }
+            .product-card { min-width: 240px; flex: 0 0 auto; scroll-snap-align: start; }
+
+            .testimonials-track {
+                display: flex;
+                overflow-x: auto;
+                scroll-snap-type: x mandatory;
+                gap: 15px;
+                padding-bottom: 15px;
+                scrollbar-width: none;
+                transform: none !important;
+            }
+            .testimonials-track::-webkit-scrollbar { display: none; }
+            
+            .testimonial-card { 
+                min-width: 85vw; 
+                max-width: 85vw;
+                flex: 0 0 auto; 
+                scroll-snap-align: center; 
+                height: auto; 
+                white-space: normal;
+            }
+
+            .features-grid, .ingredients-grid, .stats-grid {
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                gap: 10px;
+            }
+
+            .feature-card { padding: 15px 12px; }
+            .feature-icon-box { width: 45px; height: 45px; font-size: 1.1rem; margin-bottom: 10px; }
+            .feature-card h3 { font-size: 1rem; }
+            .feature-card p { font-size: 0.75rem; }
+            
+            .product-img-box { height: 150px; }
+            .product-details { padding: 12px; }
+            .product-details h3 { font-size: 1rem; }
+            .product-details p { font-size: 0.75rem; margin-bottom: 8px; }
+            .product-price { font-size: 1rem; }
+            .btn-buy { padding: 6px 12px; font-size: 0.75rem; width: 100%; text-align: center; }
+
+            .ingredient-item { padding: 20px 10px; }
+            .ingredient-item i { font-size: 1.5rem; margin-bottom: 8px; }
+            .ingredient-item h4 { font-size: 0.9rem; }
+            .ingredient-item p { font-size: 0.75rem; }
+
+            .stat-item h3 { font-size: 1.6rem; }
+            .stat-item p { font-size: 0.75rem; }
+
+            .order-wrapper { padding: 25px 15px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Animated Marquee Ticker Bar -->
+    <div class="marquee-bar">
+        <div class="marquee-content">
+            <span>🌿 100% Organic Formula</span> <span>•</span>
+            <span>⚡ Fast Hair Growth Within Weeks</span> <span>•</span>
+            <span>🚚 Free Delivery Across Pakistan on Orders Above Rs. 1,500</span> <span>•</span>
+            <span>🌿 100% Organic Formula</span> <span>•</span>
+            <span>⚡ Fast Hair Growth Within Weeks</span> <span>•</span>
+            <span>🚚 Free Delivery Across Pakistan on Orders Above Rs. 1,500</span>
+        </div>
+    </div>
+
+    <!-- Announcement Bar -->
+    <div class="top-announcement">
+        <i class="fa-solid fa-truck-fast"></i> Cash on Delivery Available &nbsp;|&nbsp; <span>Order Now via WhatsApp</span>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="nav-container">
+            <a href="#" class="brand-logo"><i class="fa-solid fa-leaf"></i> Al Makkah <span>Oil</span></a>
+            <nav class="nav-links" id="navLinks">
+                <a href="#hero">Home</a>
+                <a href="#about">About Us</a>
+                <a href="#features">Benefits</a>
+                <a href="#products">Products</a>
+                <a href="#testimonials">Reviews</a>
+                <a href="#order" class="nav-cta">Order Now</a>
+            </nav>
+            <div class="mobile-menu-btn" onclick="document.getElementById('navLinks').classList.toggle('mobile-active')">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-grid">
+            <div class="hero-content">
+                <div class="hero-badge"><i class="fa-solid fa-award"></i> Pakistan's Premium Herbal Remedy</div>
+                <h1>Stop Hair Fall.<br>Spark <span>Fast Growth</span>.</h1>
+                <p>Traditional herbal formulation crafted with potent botanical oils to awaken dormant hair follicles and stop shedding naturally.</p>
+                <div class="hero-actions">
+                    <a href="#order" class="btn-primary"><i class="fa-solid fa-bag-shopping"></i> Order Now</a>
+                    <a href="#products" class="btn-secondary">Explore Products</a>
+                </div>
+            </div>
+            <div class="hero-image-box">
+                <div class="hero-card">
+                    <img src="https://images.unsplash.com/photo-1526947425960-945c6e72858f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Al Makkah Hair Oil Premium">
+                    <h3 class="product-title">Classic Hair Oil</h3>
+                    <div class="price-tag">Rs. 1,299 <span>Rs. 1,800</span></div>
+                    <a href="#order" class="btn-primary" style="width: 100%; justify-content: center; font-size: 0.95rem;">Order With COD</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="stats-grid">
+            <div class="stat-item"><h3>50K+</h3><p>Happy Customers</p></div>
+            <div class="stat-item"><h3>100%</h3><p>Natural Herbs</p></div>
+            <div class="stat-item"><h3>14 Days</h3><p>Visible Result</p></div>
+            <div class="stat-item"><h3>4.9★</h3><p>Avg. Rating</p></div>
+        </div>
+    </section>
+
+    <!-- About Us -->
+    <section id="about" class="about-section">
+        <div class="about-grid">
+            <div class="about-image-wrapper">
+                <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Healthy Hair Natural">
+            </div>
+            <div class="about-content">
+                <span style="color: var(--accent); font-weight: 700; text-transform: uppercase; font-size: 0.8rem; margin-bottom: 8px; display: block;">Our Heritage</span>
+                <h2>Rooted in Tradition, Backed by Results</h2>
+                <p>Al Makkah Hair Oil provides a pure, chemical-free herbal solution for premature thinning, bald patches, and chronic hair fall using traditional cold-pressed methods.</p>
+                <div class="about-features">
+                    <div class="about-feature-item"><i class="fa-solid fa-check"></i> Zero Parabens</div>
+                    <div class="about-feature-item"><i class="fa-solid fa-check"></i> Lab Tested</div>
+                    <div class="about-feature-item"><i class="fa-solid fa-check"></i> All Hair Types</div>
+                    <div class="about-feature-item"><i class="fa-solid fa-check"></i> Cruelty-Free</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits -->
+    <section id="features" style="background-color: var(--bg-light);">
+        <div class="section-header">
+            <span>Key Benefits</span>
+            <h2>Why Choose Al Makkah?</h2>
+            <p>Targeting root causes of hair degradation for complete care.</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon-box"><i class="fa-solid fa-shield-halved"></i></div>
+                <h3>Hair Fall Control</h3>
+                <p>Strengthens weak roots instantly, minimizing everyday shedding.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon-box"><i class="fa-solid fa-bolt"></i></div>
+                <h3>Accelerated Growth</h3>
+                <p>Stimulates micro-circulation in scalp to awaken follicles.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon-box"><i class="fa-solid fa-droplet"></i></div>
+                <h3>Deep Scalp Care</h3>
+                <p>Cures chronic dandruff, itchy scalp, and dry hair shafts.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products with Direct WhatsApp "Buy Now" Integration -->
+    <section id="products" class="products-section">
+        <div class="section-header">
+            <span>Our Catalog</span>
+            <h2>Choose Your Solution</h2>
+            <p>Explore our carefully crafted herbal formulas.</p>
+        </div>
+        <div class="products-grid">
+            <div class="product-card">
+                <div class="product-img-box">
+                    <span class="badge-tag">Best Seller</span>
+                    <img src="https://images.unsplash.com/photo-1535585209827-a15fcdbc4c2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Classic Oil">
+                </div>
+                <div class="product-details">
+                    <div>
+                        <h3>Classic Hair Oil</h3>
+                        <p>200ml formula for daily fall control.</p>
+                    </div>
+                    <div class="product-footer">
+                        <div class="product-price">Rs. 1,299 <span>1,800</span></div>
+                        <button class="btn-buy" onclick="buyNowWhatsApp('Classic Hair Oil', 'Rs. 1,299')">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-img-box">
+                    <span class="badge-tag" style="background:var(--primary); color:#fff;">Combo</span>
+                    <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Combo Pack">
+                </div>
+                <div class="product-details">
+                    <div>
+                        <h3>Double Growth</h3>
+                        <p>2-bottle bundle for 2-month care.</p>
+                    </div>
+                    <div class="product-footer">
+                        <div class="product-price">Rs. 2,399 <span>3,500</span></div>
+                        <button class="btn-buy" onclick="buyNowWhatsApp('Double Growth Pack', 'Rs. 2,399')">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-img-box">
+                    <span class="badge-tag" style="background:#2b3a32; color:#fff;">Mega</span>
+                    <img src="https://images.unsplash.com/photo-1617897903246-719242758050?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Family Pack">
+                </div>
+                <div class="product-details">
+                    <div>
+                        <h3>Family Mega Pack</h3>
+                        <p>3 Bottles value pack for families.</p>
+                    </div>
+                    <div class="product-footer">
+                        <div class="product-price">Rs. 3,399 <span>5,000</span></div>
+                        <button class="btn-buy" onclick="buyNowWhatsApp('Family Mega Pack', 'Rs. 3,399')">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-img-box">
+                    <span class="badge-tag" style="background:var(--accent); color:var(--primary-dark);">Special</span>
+                    <img src="https://images.unsplash.com/photo-1608248597359-f538356d773c?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Royal Edition">
+                </div>
+                <div class="product-details">
+                    <div>
+                        <h3>Royal Gold Edition</h3>
+                        <p>Concentrated oil with gold flakes.</p>
+                    </div>
+                    <div class="product-footer">
+                        <div class="product-price">Rs. 1,899 <span>2,500</span></div>
+                        <button class="btn-buy" onclick="buyNowWhatsApp('Royal Gold Edition', 'Rs. 1,899')">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ingredients -->
+    <section class="ingredients-section">
+        <div class="section-header" style="margin-bottom: 30px;">
+            <span style="color: var(--accent);">Ingredients</span>
+            <h2>Pure & Powerful</h2>
+            <p>100% natural herbs with zero chemical processing.</p>
+        </div>
+        <div class="ingredients-grid">
+            <div class="ingredient-item"><i class="fa-solid fa-seedling"></i><h4>Herbal Extracts</h4><p>Follicle stimulation.</p></div>
+            <div class="ingredient-item"><i class="fa-solid fa-droplet"></i><h4>Botanical Oils</h4><p>Locks hydration.</p></div>
+            <div class="ingredient-item"><i class="fa-solid fa-spa"></i><h4>Vitamins</h4><p>Glossy shine.</p></div>
+            <div class="ingredient-item"><i class="fa-solid fa-leaf"></i><h4>Natural Aroma</h4><p>Clean fragrance.</p></div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" style="background-color: var(--bg-light);">
+        <div class="section-header">
+            <span>Reviews</span>
+            <h2>Loved Across Pakistan</h2>
+            <p>Real experiences from our verified buyers.</p>
+        </div>
+        <div class="testimonials-container">
+            <div class="testimonials-track" id="testimonialTrack">
+                <div class="testimonial-card">
+                    <div>
+                        <div class="testimonial-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                        <p>"Mera hair fall sirf 10 din mein drastically kam ho gaya hai. Fast growth bhi notice ki hai maine. Highly recommended!"</p>
+                    </div>
+                    <div class="client-meta"><h4>Ayesha Khan</h4><span>Lahore</span></div>
+                </div>
+                <div class="testimonial-card">
+                    <div>
+                        <div class="testimonial-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                        <p>"Best natural oil I've used so far. Non-sticky feel hai aur khushbu bhi bohot natural aur achhi hai. Quality is top-notch."</p>
+                    </div>
+                    <div class="client-meta"><h4>Usman Ali</h4><span>Karachi</span></div>
+                </div>
+                <div class="testimonial-card">
+                    <div>
+                        <div class="testimonial-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                        <p>"Baal pehle bohot thin ho gaye thay, but Al Makkah use karne ke baad hair density aur volume kafi behtar hui hai."</p>
+                    </div>
+                    <div class="client-meta"><h4>Fatima Noor</h4><span>Islamabad</span></div>
+                </div>
+                <div class="testimonial-card">
+                    <div>
+                        <div class="testimonial-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                        <p>"Best organic hair oil in Pakistan. Fast delivery and amazing customer support service."</p>
+                    </div>
+                    <div class="client-meta"><h4>Hamza Malik</h4><span>Faisalabad</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Section -->
+    <section id="order" class="order-section">
+        <div class="order-wrapper">
+            <div class="section-header" style="margin-bottom: 25px;">
+                <span style="color: var(--accent);">Checkout</span>
+                <h2>Place Your Order</h2>
+                <p>Book your bottle today with Cash on Delivery (COD).</p>
+            </div>
+            <form class="order-form" id="orderForm">
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" id="custName" placeholder="e.g. Ali Raza" required>
+                </div>
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="tel" id="custPhone" placeholder="03001234567" required>
+                </div>
+                <div class="form-group">
+                    <label>Select Package</label>
+                    <select id="custProduct" required>
+                        <option value="Classic Hair Oil - Rs. 1,299">Classic Hair Oil - Rs. 1,299</option>
+                        <option value="Double Growth Pack - Rs. 2,399">Double Growth Pack - Rs. 2,399</option>
+                        <option value="Family Mega Pack - Rs. 3,399">Family Mega Pack - Rs. 3,399</option>
+                        <option value="Royal Gold Edition - Rs. 1,899">Royal Gold Edition - Rs. 1,899</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>City</label>
+                    <input type="text" id="custCity" placeholder="Lahore" required>
+                </div>
+                <div class="form-group">
+                    <label>Complete Address</label>
+                    <textarea id="custAddress" rows="2" placeholder="House #, Street, Area" required></textarea>
+                </div>
+                <button type="submit" class="btn-submit-order">Confirm Order via WhatsApp (COD)</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <a href="#" class="brand-logo" style="color: var(--white); margin-bottom: 12px; display: inline-flex;">
+                    <i class="fa-solid fa-leaf"></i> Al Makkah
+                </a>
+                <p>Pakistan's leading natural remedy for complete hair fall control.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul class="footer-links-list">
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#products">Products</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Support</h3>
+                <ul class="footer-links-list">
+                    <li><a href="#order">Shipping Info</a></li>
+                    <li><a href="#testimonials">Reviews</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Contact</h3>
+                <ul class="footer-links-list">
+                    <li><i class="fa-solid fa-location-dot" style="color:var(--accent); margin-right:6px;"></i> Lahore, Pakistan</li>
+                    <li><i class="fa-solid fa-phone" style="color:var(--accent); margin-right:6px;"></i> +92 329 4357248</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 Al Makkah Hair Oil. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script>
+        // Desktop Auto-sliding Testimonials
+        const track = document.getElementById('testimonialTrack');
+        let index = 0;
+        function slideTestimonials() {
+            if (window.innerWidth > 768) {
+                const cards = track.children;
+                const totalCards = cards.length;
+                index++;
+                if (index > totalCards - 3) {
+                    index = 0;
+                }
+                const cardWidth = cards[0].getBoundingClientRect().width + 25;
+                track.style.transform = `translateX(-${index * cardWidth}px)`;
+            }
+        }
+        setInterval(slideTestimonials, 4000);
+
+        // Direct "Buy Now" WhatsApp Integration for Products
+        function buyNowWhatsApp(productName, productPrice) {
+            const whatsappNumber = "923294357248";
+            const message = `🌿 *DIRECT PRODUCT INQUIRY / BUY NOW* 🌿%0A%0A` +
+                            `🛍️ *Product:* ${productName}%0A` +
+                            `💰 *Price:* ${productPrice}%0A%0A` +
+                            `✨ I want to buy this product. Please share order details!`;
+            const whatsappURL = `https://wa.me/${whatsappNumber}?text=${message}`;
+            window.open(whatsappURL, '_blank');
+        }
+
+        // WhatsApp Bill Generator for Main Form with Number 03294357248
+        document.getElementById('orderForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('custName').value.trim();
+            const phone = document.getElementById('custPhone').value.trim();
+            const product = document.getElementById('custProduct').value;
+            const city = document.getElementById('custCity').value.trim();
+            const address = document.getElementById('custAddress').value.trim();
+
+            const whatsappNumber = "923294357248";
+
+            const message = `🌿 *NEW ORDER RECEIVED - AL MAKKAH HAIR OIL* 🌿%0A%0A` +
+                            `👤 *Customer Name:* ${name}%0A` +
+                            `📞 *Phone Number:* ${phone}%0A` +
+                            `🛍️ *Selected Package:* ${product}%0A` +
+                            `🏙️ *City:* ${city}%0A` +
+                            `📍 *Delivery Address:* ${address}%0A%0A` +
+                            `💳 *Payment Method:* Cash on Delivery (COD)%0A` +
+                            `✨ Kindly confirm this order. Thank you!`;
+
+            const whatsappURL = `https://wa.me/${whatsappNumber}?text=${message}`;
+            window.open(whatsappURL, '_blank');
+        });
+    </script>
+</body>
+</html>
